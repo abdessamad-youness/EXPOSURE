@@ -1,0 +1,4 @@
+[
+  {"id":"DEMO-01","product":"Cloudberry","introduced":"1.9","fixed":"1.10","severity":"high"},
+  {"id":"DEMO-02","product":"Inkstone","introduced":"2.0","fixed":"2.2","severity":"medium"}
+]

@@ -1,0 +1,10 @@
+[
+  {"id":"edge-01","software":[
+    {"product":"Cloudberry","version":"1.9","running":true},
+    {"product":"Inkstone","version":"2.0","running":false}
+  ]},
+  {"id":"worker-02","software":[
+    {"product":"Cloudberry","version":"1.10","running":true},
+    {"product":"Inkstone","version":"2.1","running":true}
+  ]}
+]
