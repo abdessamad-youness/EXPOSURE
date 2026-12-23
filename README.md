@@ -1,3 +1,11 @@
+<p align="center"><img src="assets/banner.svg" alt="EXPOSURE" width="100%"></p>
+
+<p align="center"><img src="assets/logo.svg" width="120" alt="EXPOSURE logo"></p>
+
+| Patch priority | Findings | Machines |
+|---|---|---|
+| <img src="assets/screenshot-patches.svg" width="320"> | <img src="assets/screenshot-findings.svg" width="320"> | <img src="assets/screenshot-machines.svg" width="320"> |
+
 # EXPOSURE
 
 ## Offline container
